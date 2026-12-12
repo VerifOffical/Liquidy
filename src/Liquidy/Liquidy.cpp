@@ -150,7 +150,7 @@ int main() {
 	std::this_thread::sleep_for(std::chrono::milliseconds(1000));
 	std::cin >> val;
 	if (val.c_str()[0] != 'S') {
-		screenHeight = std::stof(val);
+		screenWidth = std::stof(val);
 		std::cout << "Window height(0 - fullscreen) = ";
 		std::cin >> screenHeight;
 		std::cout << "Window FPS(0 - vsync) = ";

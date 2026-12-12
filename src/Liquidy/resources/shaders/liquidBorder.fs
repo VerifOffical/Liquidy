@@ -11,9 +11,9 @@ void main() {
     vec4 resn = (res.rgb != vec3(0.0)) ? vec4(0.1, 0.1, 0.1, 1.0) : vec4(0.0, 0.0, 0.0, 1.0);
 
     int r = int(rad);
-    for (int y = -6; y <= 6; y++) {
+    for (int y = -1; y <= 1; y++) {
         if (abs(y) > r) continue;
-        for (int x = -6; x <= 6; x++) {
+        for (int x = -1; x <= 1; x++) {
             if (abs(x) > r) continue;
             if (float(x*x + y*y) <= rad*rad) { 
                 vec2 uv = (pos + vec2(float(x), float(y))) / size;
