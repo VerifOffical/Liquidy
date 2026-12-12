@@ -322,7 +322,7 @@ int main() {
 					float spawnRadius = float(brad) / 10.0;
 					if (r != 2 && ui && shape != 1)DrawCircleLines(m.x, m.y, spawnRadius * scale, float(brad) / 10.0 < 12.0 ? WHITE : ORANGE);
 					float eraseRadius = float(brad) / 10.0;
-					if(shape == 1 && ui)DrawRectangleLines(m.x - eraseRadius * scale, m.y - eraseRadius * scale, eraseRadius * scale * 2, eraseRadius * scale * 2, RED);
+					if(shape == 1 && ui)DrawRectangleLines(m.x - eraseRadius * scale, m.y - eraseRadius * scale, eraseRadius * scale * 2, eraseRadius * scale * 2, float(brad) / 10.0 < 12.0 ? WHITE : ORANGE);
 					if (IsMouseButtonDown(MOUSE_MIDDLE_BUTTON)) {
 						b2Vec2 mousePos(m.x / scale, m.y / scale);
 						float touchRadius = float(brad) / 10.0;
