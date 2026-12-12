@@ -1,0 +1,21 @@
+Liquidy Help
+1. Basic Controls (affected by radius and shape)
+	LMB in liquid mode - draw liquid with current shape (liquid type = [water | honey]).
+	RMB in liquid mode - erase particles with current shape.
+	LMB in liquid mode (liquid type = [jelly]) - hold and drag to preview the jelly outline, release to spawn it (uses current shape).
+	MMB (mouse wheel click) in liquid mode - push liquid and boxes away.
+2. Solid Objects (BOXES / PLANKS)
+	LMB in build mode - hold, drag, and release to create a plank between the start and end points.
+	RMB in build mode - delete [plank | box].
+	MMB (mouse wheel click) in build mode - hold to preview a box (affected by radius), release to spawn it.
+3. Parameter Controls
+	MOUSE WHEEL - change radius.
+	LEFT SHIFT - [hide | show] UI.
+	RIGHT SHIFT - change shape [circle | rect].
+	ENTER - change liquid type [water | honey | jelly].
+	BACKSPACE - change mode [liquid | build].
+	SPACE - change status [run | paused].
+	R - !RESTART!, EVERYTHING WILL BE RESET TO INITIAL STATE.
+	ESC - exit.
+	F1 - help.
+	C - destroy all particles.

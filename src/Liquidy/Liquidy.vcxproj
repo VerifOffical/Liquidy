@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{5e626db1-77e7-4b20-a1f6-eba4005517b7}</ProjectGuid>
+    <RootNamespace>Liquidy</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\NEO\source\repos\Liquidy\Liquidy\liquidfun;C:\Users\NEO\source\repos\Liquidy\Liquidy\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>raylib.lib;winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Users\NEO\source\repos\Liquidy\Liquidy\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="liquidfun\Box2D\Collision\b2BroadPhase.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\b2CollideCircle.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\b2CollideEdge.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\b2CollidePolygon.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\b2Collision.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\b2Distance.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\b2DynamicTree.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\b2TimeOfImpact.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\Shapes\b2ChainShape.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\Shapes\b2CircleShape.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\Shapes\b2EdgeShape.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Collision\Shapes\b2PolygonShape.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Common\b2BlockAllocator.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Common\b2Draw.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Common\b2FreeList.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Common\b2Math.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Common\b2Settings.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Common\b2StackAllocator.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Common\b2Stat.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Common\b2Timer.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Common\b2TrackedBlock.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\b2Body.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\b2ContactManager.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\b2Fixture.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\b2Island.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\b2World.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\b2WorldCallbacks.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Contacts\b2ChainAndCircleContact.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Contacts\b2ChainAndPolygonContact.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Contacts\b2CircleContact.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Contacts\b2Contact.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Contacts\b2ContactSolver.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Contacts\b2EdgeAndCircleContact.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Contacts\b2EdgeAndPolygonContact.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Contacts\b2PolygonAndCircleContact.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Contacts\b2PolygonContact.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2DistanceJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2FrictionJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2GearJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2Joint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2MotorJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2MouseJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2PrismaticJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2PulleyJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2RevoluteJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2RopeJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2WeldJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Dynamics\Joints\b2WheelJoint.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Particle\b2Particle.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Particle\b2ParticleAssembly.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Particle\b2ParticleGroup.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Particle\b2ParticleSystem.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Particle\b2VoronoiDiagram.cpp" />
+    <ClCompile Include="liquidfun\Box2D\Rope\b2Rope.cpp" />
+    <ClCompile Include="Liquidy.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="liquidfun\Box2D\Box2D.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
