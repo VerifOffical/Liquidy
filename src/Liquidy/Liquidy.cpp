@@ -146,9 +146,9 @@ int main() {
 		UnloadFileText(helpctr);
 	}
 	std::string val = "S";
-	std::cout << "Window width(0 - fullscreen, S - SKIP, base values) = auto" << "\n";
+	std::cout << "Window width(0 - fullscreen, S - SKIP, base values) = ";//auto"; << "\n";
 	std::this_thread::sleep_for(std::chrono::milliseconds(1000));
-	//std::cin >> val;
+	std::cin >> val;
 	if (val.c_str()[0] != 'S') {
 		screenHeight = std::stof(val);
 		std::cout << "Window height(0 - fullscreen) = ";
